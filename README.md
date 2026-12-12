@@ -1,5 +1,1 @@
-- 👋 Hi there, I'm Adrian!
-- 💻 I am a Master's student in Electrical Engineering & Computer Sciences (EECS), specializing in Computer Systems at UC Berkeley.
-- 🔭 Interested in machine learning, systems infrastructure, and data engineering.
-- 📫 How to reach me: adrianapsay@berkeley.edu, or my [LinkedIn](https://www.linkedin.com/in/adrianapsay/).
-- ⚡ Outside of tech, I love weightlifting, playing the electric guitar, and listening to music.
+- 👋 Hi there, I'm Adrian! I'm a Master's student in Electrical Engineering & Computer Sciences (EECS) at UC Berkeley, specializing in computer systems.
